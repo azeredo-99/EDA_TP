@@ -1,0 +1,12 @@
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.pdb
+*.idb
+*.log
+*.tlog
+*.recipe
+*.exe
+.vs/
